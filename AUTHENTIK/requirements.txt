@@ -1,0 +1,6 @@
+streamlit
+groq
+transformers
+torch
+requests
+plotly
